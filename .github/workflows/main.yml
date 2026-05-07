@@ -1,0 +1,22 @@
+name: My First CI/CD
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Code lo
+      uses: actions/checkout@v3
+      
+    - name: Hello print karo
+      run: echo "CI/CD chal raha hai!"
+      
+    - name: Date dekho
+      run: date
+      
+    - name: Files dekho
+      run: ls -la
